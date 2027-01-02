@@ -81,6 +81,8 @@ mkdir $HOME\.privateer\bin -Force
 pvtr version
 ```
 
+**If Windows blocks `pvtr.exe`:** on PCs with Smart App Control turned on, the last step can fail with `An Application Control policy has blocked this file`, because `pvtr.exe` is not signed. You don't need to turn Smart App Control off. Use WSL or a Linux container in Docker instead, and follow [Option 1](#option-1-install-via-script-macos--linux--wsl) there.
+
 ## Option 3: Build from source
 
 Use this option if you want to run the latest unreleased code or contribute to Privateer development.
